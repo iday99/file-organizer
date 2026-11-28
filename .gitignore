@@ -1,0 +1,13 @@
+# 本地运行配置与历史（含个人路径，不上传）
+config.json
+history.json
+失败清单_*.csv
+
+# 构建与缓存产物
+build/
+__pycache__/
+*.py[cod]
+*.spec
+
+# 版本控制元数据
+.svn/
